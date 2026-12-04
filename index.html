@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b1029">
+<meta name="description" content="A royal invitation to our anniversary celebration at Little Italy.">
+<title>The Anniversary Soirée | A Royal Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2b1029;--plum2:#4a173b;--gold:#b88736;--gold2:#e5c47b;--ivory:#f8efd9;--ink:#3a1c2c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 15%,#65334d 0,#291027 58%,#160b19 100%);color:var(--ink);font-family:Montserrat,sans-serif;display:flex;justify-content:center;padding:34px 14px;overflow-x:hidden}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+.shell{width:min(100%,680px);position:relative;background:var(--ivory);box-shadow:0 28px 90px #08040b99;border:1px solid var(--gold);padding:10px}
+.outer-ornament{position:absolute;inset:17px;border:1px solid var(--gold);pointer-events:none;z-index:2}
+.cover,.invitation{position:relative;text-align:center;min-height:850px;padding:62px 35px 42px;background:radial-gradient(ellipse at center,#fff9e9 0,#f6ecd4 75%,#ead9b8 100%);overflow:hidden}
+.cover:before,.invitation:before{content:"";position:absolute;inset:9px;border:1px solid #c69b50;pointer-events:none}
+.cover:after,.invitation:after{content:"";position:absolute;inset:17px;border:1px solid #dfc58f;pointer-events:none}
+.cover-top,.cover-foot,.eyebrow,.tap,footer{font-size:9px;letter-spacing:.24em;color:#815b2a}
+.crest,.ornament{color:var(--gold);font-family:serif;font-size:30px}
+.crest span{font-size:22px;padding:0 10px}
+.eyebrow{margin:34px 0 15px}
+.cover h1{font:600 clamp(43px,9vw,67px)/.95 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.025em;color:var(--plum);margin:0}
+.script{font:400 clamp(44px,10vw,66px)/1.15 'Great Vibes',cursive;color:#a87527;margin:5px 0 35px}
+.seal-wrap{display:flex;justify-content:center;margin:20px auto 13px}
+.seal{width:94px;height:94px;border-radius:50%;border:2px solid #f0d58c;background:radial-gradient(circle at 35% 30%,#a34a54,#671a3b 70%);box-shadow:0 0 0 5px #a87832,0 0 0 8px #f5e3b8,0 9px 18px #4b203c66;color:#f4d68e;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transition:transform .3s,filter .3s}
+.seal:hover{transform:scale(1.07) rotate(-5deg);filter:brightness(1.12)}.seal span{font-size:28px}.seal small{font:600 8px Montserrat;letter-spacing:.22em}
+.tap{font-size:8px;margin-top:22px}.cover-foot{position:absolute;bottom:45px;left:0;right:0;font-size:8px}
+.invitation{display:none;min-height:980px;padding-top:48px;animation:reveal .9s ease both}.invitation.show{display:block}.cover.hide{display:none}
+@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.invitation .eyebrow{margin:23px 0 12px}
+.invitation h2{font:600 clamp(39px,8vw,58px)/.94 'Cormorant Garamond',serif;text-transform:uppercase;color:var(--plum);margin:0}
+.invitation h2 span{font:400 46px 'Great Vibes',cursive;text-transform:none;color:#a87527}
+.flourish{color:#b8893c;font-size:13px;letter-spacing:.08em;margin:19px auto}
+.intro{font:400 16px/1.75 'Cormorant Garamond',serif;color:#624b3c;margin:0 auto 25px}
+.venue-art{width:min(100%,470px);height:260px;margin:0 auto 20px;position:relative;display:flex;align-items:end;justify-content:center;background:linear-gradient(#f6ead0,#ead7b6);border-bottom:2px solid #b78b4d;overflow:hidden}
+.venue-art:before{content:"";position:absolute;top:28px;width:78%;height:195px;border:5px double #b58a4c;border-bottom:0;border-radius:190px 190px 0 0;background:linear-gradient(90deg,#e7d5b5,#fff4dd 45%,#e1c99e)}
+.arch{position:absolute;bottom:23px;width:70%;height:176px;border:3px solid #ae8245;border-bottom:0;border-radius:140px 140px 0 0;background:#f4e6c9;overflow:hidden}
+.awning{position:absolute;top:36px;left:12%;width:76%;padding:9px 0;background:repeating-linear-gradient(90deg,#401832 0 32px,#5d2442 32px 64px);color:#f4d58c;border-top:2px solid #c79b4f;border-bottom:2px solid #c79b4f;font:italic 20px 'Cormorant Garamond',serif;z-index:2}
+.windows{position:absolute;bottom:0;left:12%;width:76%;height:86px;display:flex;gap:5px}.windows i{flex:1;border:4px solid #6d452e;background:repeating-linear-gradient(90deg,#f7d99a 0 4px,#b77737 5px 8px);box-shadow:inset 0 0 18px #ffdd8a}
+.door{position:absolute;bottom:0;left:42%;width:16%;height:78px;border:4px solid #69452e;background:linear-gradient(90deg,#4a2a28,#9b6339,#4a2a28)}
+.ivy{position:absolute;top:8px;color:#9a7139;font-size:23px;z-index:3}.ivy.left{left:-18px;transform:rotate(-30deg)}.ivy.right{right:-18px;transform:scaleX(-1) rotate(-30deg)}
+.planter{position:absolute;bottom:0;color:#6b6a37;font-size:36px}.pleft{left:3%}.pright{right:3%}
+.art-caption{position:absolute;bottom:4px;margin:0;color:#8d6b3d;font:italic 13px 'Cormorant Garamond',serif}
+.details{display:flex;justify-content:center;align-items:center;gap:30px;margin:23px auto 8px}
+.details>div{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:150px}
+.detail-icon{font-size:28px;color:#a8782e}.details small{font-size:8px;letter-spacing:.22em;color:#92703d}
+.details strong{font:600 27px 'Cormorant Garamond',serif;color:var(--plum)}.rule{height:66px;width:1px;background:#c6a66b}
+.invitation h3{font:600 35px 'Cormorant Garamond',serif;color:var(--plum);margin:4px 0}
+.address-note{font:italic 15px 'Cormorant Garamond',serif;color:#7b6044}
+.map-link{display:inline-block;margin-top:9px;padding:11px 23px;border:1px solid #b78b43;color:#76511e;text-decoration:none;font-size:9px;letter-spacing:.18em;transition:.2s}
+.map-link:hover{background:#b78b43;color:#fff}
+.closing{font:italic 24px 'Great Vibes',cursive;color:#a87527;margin:28px 0 0}
+.closing span{display:block;font:11px Montserrat;letter-spacing:.08em;color:#765d48;margin-top:9px}
+.bottom{margin-top:15px}
+footer{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;background:#2b1029;color:#e7ca8d;font-size:8px;letter-spacing:.14em}
+footer button{background:none;border:0;color:#f0d79d;font:inherit;letter-spacing:inherit;cursor:pointer}footer button:hover{text-decoration:underline}
+@media(max-width:520px){body{padding:12px 7px}.cover,.invitation{padding-left:23px;padding-right:23px;min-height:790px}.invitation{min-height:930px}.details{gap:12px}.details>div{min-width:125px}.details strong{font-size:24px}.intro{font-size:15px}.venue-art{height:235px}.arch{height:160px}.cover-foot{font-size:7px;letter-spacing:.14em}footer{padding:15px 10px;font-size:7px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<main class="shell">
+  <div class="outer-ornament" aria-hidden="true"></div>
+  <section class="cover" id="cover">
+    <div class="cover-top">A CELEBRATION OF LOVE & TOGETHERNESS</div>
+    <div class="crest">❧ <span>✦</span> ❧</div>
+    <p class="eyebrow">YOU ARE CORDIALLY INVITED</p>
+    <h1>Our Anniversary</h1>
+    <p class="script">A Royal Celebration</p>
+    <div class="seal-wrap"><button class="seal" id="openInvite" aria-label="Open your invitation"><span>✦</span><small>OPEN</small></button></div>
+    <p class="tap">TAP THE SEAL TO OPEN</p>
+    <div class="cover-foot">AN OCCASION TO CHERISH · A MOMENT TO CELEBRATE</div>
+  </section>
+  <section class="invitation" id="invitation" aria-hidden="true">
+    <div class="ornament top">✦ ❧ ✦</div>
+    <p class="eyebrow">WITH JOY IN OUR HEARTS</p>
+    <h2>You are invited<br><span>to celebrate</span></h2>
+    <div class="flourish">──────── ❦ ────────</div>
+    <p class="intro">An afternoon of warmth, laughter and beautiful memories awaits.<br>We would be delighted to have you join us.</p>
+    <div class="venue-art" aria-label="Stylised illustration of an Italian restaurant entrance">
+      <div class="arch"><div class="ivy left">✿ ❧ ✿</div><div class="ivy right">✿ ❧ ✿</div><div class="awning">LITTLE ITALY</div><div class="windows"><i></i><i></i><i></i></div><div class="door"></div><div class="planter pleft">❧</div><div class="planter pright">❧</div></div>
+      <p class="art-caption">An Italian afternoon awaits</p>
+    </div>
+    <div class="details">
+      <div><span class="detail-icon">♧</span><small>THE DATE</small><strong>5 December</strong></div>
+      <i class="rule"></i>
+      <div><span class="detail-icon">◷</span><small>THE TIME</small><strong>12:05 PM</strong></div>
+    </div>
+    <div class="flourish">──────── ❦ ────────</div>
+    <p class="eyebrow">THE PLACE</p>
+    <h3>Little Italy</h3>
+    <p class="address-note">Join us for a memorable celebration</p>
+    <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Little+Italy+restaurant" target="_blank" rel="noopener">VIEW VENUE ↗</a>
+    <div class="closing">With love,<span>We look forward to celebrating with you</span></div>
+    <div class="ornament bottom">❧ ✦ ❧</div>
+  </section>
+  <footer><span>AN INVITATION TO A SPECIAL DAY</span><button id="shareBtn">SHARE INVITATION ↗</button></footer>
+</main>
+<script>
+const openButton=document.getElementById('openInvite');
+openButton.addEventListener('click',()=>{
+  document.getElementById('cover').classList.add('hide');
+  const invite=document.getElementById('invitation');
+  invite.classList.add('show');invite.setAttribute('aria-hidden','false');
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+document.getElementById('shareBtn').addEventListener('click',async()=>{
+  const data={title:'The Anniversary Soirée',text:'You are invited to our anniversary celebration at Little Italy on 5 December at 12:05 PM.',url:location.href};
+  try{if(navigator.share) await navigator.share(data);else{await navigator.clipboard.writeText(location.href);alert('Invitation link copied.');}}
+  catch(e){if(e.name!=='AbortError') alert('Please copy this page URL to share the invitation.');}
+});
+</script>
+</body>
+</html>
